@@ -1,145 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Baran Avisat — Defensive Security, OSINT &amp; Local AI Auditing Tools</title>
-  <meta name="description" content="Working defensive security, authorized OSINT recon engines, LLM firewalls, and supply-chain trackers by Baran Avisat. Full source code, documentation, and 1 year of bug fixes." />
-  <!-- Paste your Google Search Console verification meta tag below -->
-  <!-- <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" /> -->
-  <meta name="google-site-verification" content="hzAtUT71m9gGWaJD8PHKPJHSfUlujROArUR50j3CAAE" />
-  <meta property="og:title" content="Baran Avisat — Security &amp; AI Auditing Tools" />
-  <meta property="og:description" content="Defensive security, OSINT, and local AI auditing tools with full source code and 1 year of bug fixes. Use code LAUNCH25 for 25% off." />
-  <meta property="og:type" content="website" />
-  <style>
-    :root {
-      --bg: #0b0f19;
-      --card: #121826;
-      --border: #1e293b;
-      --text: #e2e8f0;
-      --muted: #94a3b8;
-      --accent: #22d3ee;
-      --emerald: #10b981;
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "BaranExcalibur AI-Shield",
+      "applicationCategory": "SecurityApplication",
+      "operatingSystem": "macOS, Linux",
+      "url": "https://baranavi.gumroad.com/l/excalibur-ai-shield",
+      "author": { "@type": "Person", "name": "Baran Avisat" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "PhantomLogic Recon Pro",
+      "applicationCategory": "SecurityApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "url": "https://baranavi.gumroad.com/l/phantomlogic-recon-pro",
+      "author": { "@type": "Person", "name": "Baran Avisat" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is included with each tool?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every tool includes complete readable source code, setup instructions (README), and 1 year of bug-fix support via baranavisat@gmail.com."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are these tools intended for authorized testing only?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All OSINT, reconnaissance, and AI security auditing tools are strictly designed for authorized defensive testing, internal audits, and research."
+          }
+        }
+      ]
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      padding: 2rem 1rem 4rem;
-    }
-    .container { max-width: 1040px; margin: 0 auto; }
-    header { text-align: center; padding: 3rem 1rem 2.5rem; border-bottom: 1px solid var(--border); }
-    .badge {
-      display: inline-block; padding: 0.35rem 0.9rem; border-radius: 999px;
-      background: rgba(34, 211, 238, 0.12); color: var(--accent);
-      font-size: 0.85rem; font-weight: 600; margin-bottom: 1rem;
-    }
-    h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); line-height: 1.2; margin-bottom: 1rem; }
-    header p { color: var(--muted); max-width: 680px; margin: 0 auto 1.5rem; font-size: 1.05rem; }
-    .cta-btn {
-      display: inline-block; background: var(--accent); color: #08101c;
-      font-weight: 700; padding: 0.8rem 1.6rem; border-radius: 8px;
-      text-decoration: none; transition: opacity 0.2s;
-    }
-    .cta-btn:hover { opacity: 0.9; }
-    h2 { font-size: 1.5rem; margin: 2.5rem 0 1.25rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem; }
-    .card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
-      padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between;
-    }
-    .card h3 { font-size: 1.15rem; margin-bottom: 0.5rem; color: #fff; }
-    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.25rem; }
-    .card a {
-      color: var(--emerald); font-weight: 600; text-decoration: none; font-size: 0.95rem;
-    }
-    .card a:hover { text-decoration: underline; }
-    .faq { margin-top: 3rem; border-top: 1px solid var(--border); padding-top: 2rem; }
-    .faq details {
-      background: var(--card); border: 1px solid var(--border); border-radius: 8px;
-      padding: 1rem 1.25rem; margin-bottom: 0.75rem;
-    }
-    .faq summary { font-weight: 600; cursor: pointer; color: #fff; }
-    .faq p { color: var(--muted); margin-top: 0.6rem; font-size: 0.95rem; }
-    footer { text-align: center; margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
-    footer a { color: var(--accent); text-decoration: none; }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <header>
-      <span class="badge">Use code LAUNCH25 for 25% off your first order</span>
-      <h1>Defensive Security, OSINT &amp; Local AI Auditing Tools</h1>
-      <p>Built by Baran Avisat for authorized security testing, LLM integrity auditing, and DevSecOps workflows. Every tool ships with full source code, documentation, and 1 year of bug fixes.</p>
-      <a class="cta-btn" href="https://baranavi.gumroad.com/" target="_blank" rel="noopener">Browse Full Store on Gumroad</a>
-    </header>
+  ]
+}
+</script>
 
-    <section>
-      <h2>Flagship Tools</h2>
-      <div class="grid">
-        <article class="card">
-          <div>
-            <h3>BaranExcalibur AI-Shield</h3>
-            <p>LLM Firewall &amp; Integrity Auditor for macOS and Linux. Scans prompt injection vectors, verifies model integrity, and protects local AI deployments.</p>
-          </div>
-          <a href="https://baranavi.gumroad.com/l/excalibur-ai-shield" target="_blank" rel="noopener">Get AI-Shield on Gumroad &rarr;</a>
-        </article>
-
-        <article class="card">
-          <div>
-            <h3>PhantomLogic Recon Pro</h3>
-            <p>Authorized OSINT &amp; reconnaissance engine for DNS enumeration, subdomain discovery, and structured JSON security reporting.</p>
-          </div>
-          <a href="https://baranavi.gumroad.com/l/phantomlogic-recon-pro" target="_blank" rel="noopener">Get PhantomLogic Recon Pro &rarr;</a>
-        </article>
-
-        <article class="card">
-          <div>
-            <h3>Excalibur Suite v1.1 (Free)</h3>
-            <p>100% free &amp; open Python security toolkit to test workflows, verify authorized targets, and explore our tooling ecosystem.</p>
-          </div>
-          <a href="https://baranavi.gumroad.com/l/xhbnyh" target="_blank" rel="noopener">Download Free on Gumroad &rarr;</a>
-        </article>
-
-        <article class="card">
-          <div>
-            <h3>BaranExcalibur Advanced OSINT Suite</h3>
-            <p>Comprehensive intelligence gathering and authorized attack-surface mapping engine with clean modular Python source.</p>
-          </div>
-          <a href="https://baranavi.gumroad.com/" target="_blank" rel="noopener">View on Storefront &rarr;</a>
-        </article>
-
-        <article class="card">
-          <div>
-            <h3>Elite Gungnir &amp; Nexus</h3>
-            <p>AI &amp; LLM Security Auditor alongside Supply-Chain Tracker for SBOM verification and dependency risk monitoring.</p>
-          </div>
-          <a href="https://baranavi.gumroad.com/" target="_blank" rel="noopener">Explore All Tools &rarr;</a>
-        </article>
-      </div>
-    </section>
-
-    <section class="faq">
-      <h2>Frequently Asked Questions</h2>
-      <details>
-        <summary>What is included with each tool?</summary>
-        <p>Every tool includes complete readable source code, setup instructions (README), and 1 year of bug-fix support via baranavisat@gmail.com.</p>
-      </details>
-      <details>
-        <summary>Are these tools intended for authorized testing only?</summary>
-        <p>Yes. All OSINT, reconnaissance, and AI security auditing tools are strictly designed for authorized defensive testing, internal audits, and research.</p>
-      </details>
-      <details>
-        <summary>How is checkout and delivery handled?</summary>
-        <p>All purchases, tax/VAT compliance, and instant digital file delivery are securely handled by Gumroad.</p>
-      </details>
-    </section>
-
-    <footer>
-      <p>Support: <a href="mailto:baranavisat@gmail.com">baranavisat@gmail.com</a> &middot; <a href="https://baranavi.gumroad.com/" target="_blank" rel="noopener">baranavi.gumroad.com</a></p>
-    </footer>
-  </div>
-</body>
-</html>
+  
