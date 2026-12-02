@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Replace YOUR-SITE.vercel.app with your free Vercel / GitHub Pages URL
-Sitemap: https://YOUR-SITE.vercel.app/sitemap.xml
+Sitemap: https://baranavi-security-tools.vercel.app/sitemap.xml
